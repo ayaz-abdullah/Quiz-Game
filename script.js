@@ -1,79 +1,104 @@
 let questions = [
-    {
-        question: "বাংলাদেশের রাজধানীর নাম কী?",
-        option: ["চট্টগ্রাম", "ঢাকা", "খুলনা", "রাজশাহী"],
-        answer: 1
-    },
-    {
-        question: "বাংলাদেশের জাতীয় ফুল কোনটি?",
-        option: ["গোলাপ", "শাপলা", "সূর্যমুখী", "জবা"],
-        answer: 1
-    },
-    {
-        question: "বাংলাদেশের জাতীয় পশু কোনটি?",
-        option: ["বাঘ", "হাতি", "হরিণ", "সিংহ"],
-        answer: 0
-    },
-    {
-        question: "বাংলাদেশের স্বাধীনতা দিবস কবে?",
-        option: ["১৬ ডিসেম্বর", "২১ ফেব্রুয়ারি", "২৬ মার্চ", "১৪ এপ্রিল"],
-        answer: 2
-    },
-    {
-        question: "বাংলাদেশের জাতীয় পাখি কোনটি?",
-        option: ["দোয়েল", "কোকিল", "ময়না", "শালিক"],
-        answer: 0
-    },
-    {
-        question: "বাংলাদেশের সবচেয়ে দীর্ঘ নদী কোনটি?",
-        option: ["পদ্মা", "মেঘনা", "যমুনা", "কর্ণফুলী"],
-        answer: 2
-    },
-    {
-        question: "বাংলাদেশের জাতীয় ফল কোনটি?",
-        option: ["আম", "কাঁঠাল", "লিচু", "পেয়ারা"],
-        answer: 1
-    },
-    {
-        question: "বাংলাদেশের মুদ্রার নাম কী?",
-        option: ["রুপি", "টাকা", "ডলার", "দিনার"],
-        answer: 1
-    },
-    {
-        question: "বাংলাদেশের বিজয় দিবস কবে?",
-        option: ["২৬ মার্চ", "২১ ফেব্রুয়ারি", "১৬ ডিসেম্বর", "১৪ এপ্রিল"],
-        answer: 2
-    },
-    {
-        question: "বাংলাদেশের জাতীয় সংগীত কে রচনা করেছেন?",
-        option: ["কাজী নজরুল ইসলাম", "জসীমউদ্দীন", "রবীন্দ্রনাথ ঠাকুর", "মাইকেল মধুসূদন দত্ত"],
-        answer: 2
-    },
-    {
-        question: "বাংলাদেশের বৃহত্তম সমুদ্র সৈকত কোনটি?",
-        option: ["কুয়াকাটা", "পতেঙ্গা", "কক্সবাজার", "ইনানী"],
-        answer: 2
-    },
-    {
-        question: "বাংলাদেশের জাতীয় মাছ কোনটি?",
-        option: ["ইলিশ", "রুই", "কাতলা", "বোয়াল"],
-        answer: 0
-    },
-    {
-        question: "বাংলাদেশের প্রথম রাষ্ট্রপতি কে ছিলেন?",
-        option: ["শেখ মুজিবুর রহমান", "জিয়াউর রহমান", "সৈয়দ নজরুল ইসলাম", "আবু সাঈদ চৌধুরী"],
-        answer: 0
-    },
-    {
-        question: "বাংলাদেশের জাতীয় স্মৃতিসৌধ কোথায় অবস্থিত?",
-        option: ["ঢাকা", "সাভার", "গাজীপুর", "কুমিল্লা"],
-        answer: 1
-    },
-    {
-        question: "বাংলাদেশে কয়টি বিভাগ রয়েছে?",
-        option: ["৬", "৭", "৮", "৯"],
-        answer: 2
-    }
+  {
+    question: "What is the capital city of France?",
+    option: ["London", "Berlin", "Paris", "Madrid"],
+    answer: 2
+  },
+  {
+    question: "Which is the largest ocean on Earth?",
+    option: ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    answer: 3
+  },
+  {
+    question: "Which country is known as the Land of the Rising Sun?",
+    option: ["China", "Japan", "South Korea", "Thailand"],
+    answer: 1
+  },
+  {
+    question: "What is the tallest mountain in the world?",
+    option: ["Mount Everest", "K2", "Kangchenjunga", "Lhotse"],
+    answer: 0
+  },
+  {
+    question: "Which is the longest river in the world?",
+    option: ["Amazon River", "Nile River", "Yangtze River", "Mississippi River"],
+    answer: 1
+  },
+  {
+    question: "Which country has the largest population in the world?",
+    option: ["United States", "Indonesia", "China", "India"],
+    answer: 3
+  },
+  {
+    question: "What is the smallest country in the world?",
+    option: ["Monaco", "Malta", "Vatican City", "San Marino"],
+    answer: 2
+  },
+  {
+    option: ["Canberra", "Sydney", "Melbourne", "Brisbane"],
+    question: "What is the capital of Australia?",
+    answer: 0
+  },
+  {
+    question: "Which desert is the largest hot desert in the world?",
+    option: ["Gobi Desert", "Kalahari Desert", "Sahara Desert", "Arabian Desert"],
+    answer: 2
+  },
+  {
+    question: "In which continent is the Amazon Rainforest primarily located?",
+    option: ["Africa", "Asia", "South America", "North America"],
+    answer: 2
+  },
+  {
+    question: "Which country is both a country and a continent?",
+    option: ["Greenland", "Australia", "Iceland", "Madagascar"],
+    answer: 1
+  },
+  {
+    question: "What is the capital city of Canada?",
+    option: ["Toronto", "Vancouver", "Montreal", "Ottawa"],
+    answer: 3
+  },
+  {
+    question: "Which currency is used in the United Kingdom?",
+    option: ["Euro", "Dollar", "Pound Sterling", "Yen"],
+    answer: 2
+  },
+  {
+    question: "Which European city is famous for its canals and gondolas?",
+    option: ["Paris", "Venice", "Amsterdam", "Rome"],
+    answer: 1
+  },
+  {
+    question: "What is the coldest continent on Earth?",
+    option: ["Antarctica", "Europe", "North America", "Asia"],
+    answer: 0
+  },
+  {
+    question: "Which country is famous for the ancient Pyramids of Giza?",
+    option: ["Greece", "Italy", "Egypt", "Mexico"],
+    answer: 2
+  },
+  {
+    question: "What is the capital of Japan?",
+    option: ["Kyoto", "Osaka", "Seoul", "Tokyo"],
+    answer: 3
+  },
+  {
+    question: "Which deep ocean trench is the deepest point on Earth?",
+    option: ["Java Trench", "Mariana Trench", "Puerto Rico Trench", "Tonga Trench"],
+    answer: 1
+  },
+  {
+    question: "Which country shares the longest land border with the United States?",
+    option: ["Mexico", "Canada", "Russia", "Cuba"],
+    answer: 1
+  },
+  {
+    question: "What is the capital city of Germany?",
+    option: ["Vienna", "Berlin", "Munich", "Frankfurt"],
+    answer: 1
+  }
 ];
 
 let questiontag = document.getElementById("question");
