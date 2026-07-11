@@ -51,7 +51,7 @@ Quiz-Game/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/Quiz-Game.git
+git clone https://ayaz300.github.io/Quiz-Game
 ```
 
 2. Open the project folder.
@@ -96,4 +96,4 @@ This project is licensed under the MIT License.
 
 **Your Name**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/ayaz300
