@@ -1,3 +1,4 @@
+<img width="1279" height="719" alt="Quiz-Game" src="https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png" />
 # 🧠 Quiz Game
 
 A simple and responsive Quiz Game built using **HTML**, **CSS**, and **JavaScript**. The game displays multiple-choice questions, highlights the correct answer, and allows users to navigate through the quiz.
@@ -13,20 +14,20 @@ A simple and responsive Quiz Game built using **HTML**, **CSS**, and **JavaScrip
 
 ## 📸 Screenshot
 
-> Add a screenshot of your project here.
+https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png
 
 Example:
 
 ```
 project/
 │
-├── screenshot.png
+├── https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png
 ```
 
 Then include:
 
 ```markdown
-![Quiz Game Screenshot](screenshot.png)
+![Quiz Game Screenshot](https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png)
 ```
 
 ## 📁 Project Structure
