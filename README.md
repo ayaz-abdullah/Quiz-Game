@@ -1,4 +1,4 @@
-<img width="1279" height="719" alt="Quiz-Game" src="https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png" />
+<img width="1279" height="719" alt="Quiz-Game" src="https://github.com/ayaz-abdullah/Quiz-Game/blob/main/Quiz-Game.png" />
 # 🧠 Quiz Game
 
 A simple and responsive Quiz Game built using **HTML**, **CSS**, and **JavaScript**. The game displays multiple-choice questions, highlights the correct answer, and allows users to navigate through the quiz.
@@ -14,20 +14,20 @@ A simple and responsive Quiz Game built using **HTML**, **CSS**, and **JavaScrip
 
 ## 📸 Screenshot
 
-https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png
+https://github.com/ayaz-abdullah/Quiz-Game/blob/main/Quiz-Game.png
 
 Example:
 
 ```
 project/
 │
-├── https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png
+├── https://github.com/ayaz-abdullah/Quiz-Game/blob/main/Quiz-Game.png
 ```
 
 Then include:
 
 ```markdown
-![Quiz Game Screenshot](https://github.com/ayaz300/Quiz-Game/blob/main/Quiz-Game.png)
+![Quiz Game Screenshot](https://github.com/ayaz-abdullah/Quiz-Game/blob/main/Quiz-Game.png)
 ```
 
 ## 📁 Project Structure
@@ -52,7 +52,7 @@ Quiz-Game/
 1. Clone the repository:
 
 ```bash
-git clone https://ayaz300.github.io/Quiz-Game
+git clone https://ayaz-abdullah.github.io/Quiz-Game
 ```
 
 2. Open the project folder.
@@ -97,4 +97,4 @@ This project is licensed under the MIT License.
 
 **Your Name**
 
-GitHub: https://github.com/ayaz300
+GitHub: https://github.com/ayaz-abdullah
