@@ -1,28 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quiz Game</title>
-<link rel="stylesheet" href="style.css">
-    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
 </head>
+
 <body>
     <div class="container">
         <div class="main">
-            <h3 id="question"></h3>
-            <button class="btn"></button>
-            <button class="btn"></button>
-            <button class="btn"></button>
-            <button class="btn"></button>
+            <div class="quesionInfo">
+                <p>Question <span class="numofque">1</span> of <span class="allque"></span></p>
+                <div class="score-box">
+                    <span id="score">🏆 Score : 0</span>
+                </div>
+            </div>
 
-            <button id="next">Next</button>
+            <h2 class="question"></h2>
+            <button class="option"></button>
+            <button class="option"></button>
+            <button class="option"></button>
+            <button class="option"></button>
+            
+            <div class="nextdiv">
+                <button class="btn">Next ➔</button>
+            </div>
+
+            <footer style="text-align: center; padding: 15px; font-size: 14px; color: #666;">
+                <p>© 2026 My Quiz Game | <span id="app-version">v1.1.0</span></p>
+            </footer>
+            
         </div>
     </div>
-
-<script src="script.js">
-
-</script>
-
+    <script src="script.js"></script>
 </body>
+
 </html>
