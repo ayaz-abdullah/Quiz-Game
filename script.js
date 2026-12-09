@@ -1,146 +1,125 @@
-let questions = [
+const questions = [
   {
-    question: "What is the capital city of France?",
-    option: ["London", "Berlin", "Paris", "Madrid"],
+    question: "Which planet is known as the 'Red Planet'?",
+    option: ["Venus", "Mars", "Jupiter", "Saturn"],
+    answer: 1
+  },
+  {
+    question: "How many continents are there on Earth?",
+    option: ["Five", "Six", "Seven", "Eight"],
     answer: 2
   },
   {
-    question: "Which is the largest ocean on Earth?",
+    question: "What is the largest ocean in the world?",
     option: ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
     answer: 3
   },
   {
-    question: "Which country is known as the Land of the Rising Sun?",
-    option: ["China", "Japan", "South Korea", "Thailand"],
-    answer: 1
-  },
-  {
-    question: "What is the tallest mountain in the world?",
-    option: ["Mount Everest", "K2", "Kangchenjunga", "Lhotse"],
-    answer: 0
-  },
-  {
-    question: "Which is the longest river in the world?",
-    option: ["Amazon River", "Nile River", "Yangtze River", "Mississippi River"],
-    answer: 1
-  },
-  {
-    question: "Which country has the largest population in the world?",
-    option: ["United States", "Indonesia", "China", "India"],
-    answer: 3
-  },
-  {
-    question: "What is the smallest country in the world?",
-    option: ["Monaco", "Malta", "Vatican City", "San Marino"],
+    question: "Which organ pumps blood through the human body?",
+    option: ["Lungs", "Liver", "Heart", "Stomach"],
     answer: 2
   },
   {
-    option: ["Canberra", "Sydney", "Melbourne", "Brisbane"],
-    question: "What is the capital of Australia?",
-    answer: 0
-  },
-  {
-    question: "Which desert is the largest hot desert in the world?",
-    option: ["Gobi Desert", "Kalahari Desert", "Sahara Desert", "Arabian Desert"],
+    question: "What is the boiling point of water at sea level?",
+    option: ["50°C", "80°C", "100°C", "120°C"],
     answer: 2
   },
   {
-    question: "In which continent is the Amazon Rainforest primarily located?",
-    option: ["Africa", "Asia", "South America", "North America"],
+    question: "How many legs does a spider have?",
+    option: ["Six", "Eight", "Ten", "Twelve"],
+    answer: 1
+  },
+  {
+    question: "Which is the largest planet in our Solar System?",
+    option: ["Earth", "Mars", "Jupiter", "Neptune"],
     answer: 2
   },
   {
-    question: "Which country is both a country and a continent?",
-    option: ["Greenland", "Australia", "Iceland", "Madagascar"],
+    question: "What is the smallest country in the world by area?",
+    option: ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
     answer: 1
   },
   {
-    question: "What is the capital city of Canada?",
-    option: ["Toronto", "Vancouver", "Montreal", "Ottawa"],
-    answer: 3
-  },
-  {
-    question: "Which currency is used in the United Kingdom?",
-    option: ["Euro", "Dollar", "Pound Sterling", "Yen"],
+    question: "Who painted the Mona Lisa?",
+    option: ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Michelangelo"],
     answer: 2
   },
   {
-    question: "Which European city is famous for its canals and gondolas?",
-    option: ["Paris", "Venice", "Amsterdam", "Rome"],
-    answer: 1
-  },
-  {
-    question: "What is the coldest continent on Earth?",
-    option: ["Antarctica", "Europe", "North America", "Asia"],
-    answer: 0
-  },
-  {
-    question: "Which country is famous for the ancient Pyramids of Giza?",
-    option: ["Greece", "Italy", "Egypt", "Mexico"],
+    question: "What gas do plants take in from the air for photosynthesis?",
+    option: ["Oxygen", "Nitrogen", "Carbon dioxide", "Helium"],
     answer: 2
-  },
-  {
-    question: "What is the capital of Japan?",
-    option: ["Kyoto", "Osaka", "Seoul", "Tokyo"],
-    answer: 3
-  },
-  {
-    question: "Which deep ocean trench is the deepest point on Earth?",
-    option: ["Java Trench", "Mariana Trench", "Puerto Rico Trench", "Tonga Trench"],
-    answer: 1
-  },
-  {
-    question: "Which country shares the longest land border with the United States?",
-    option: ["Mexico", "Canada", "Russia", "Cuba"],
-    answer: 1
-  },
-  {
-    question: "What is the capital city of Germany?",
-    option: ["Vienna", "Berlin", "Munich", "Frankfurt"],
-    answer: 1
   }
 ];
 
-let questiontag = document.getElementById("question");
-let option = document.querySelectorAll(".btn");
-let next = document.getElementById("next");
 let current = 0;
+let score = 0;
 
-function loadquestion() {
-    let question = questions[current];
-    questiontag.innerHTML = question.question;
-    option.forEach(btn => btn.disabled = false);
-    option.forEach((el, ind) => {
-        el.innerHTML = question.option[ind];
-        el.style.background = "";
-        el.style.color = "";
-        el.onclick = () => chackanswer(ind);
-    });
+const question = document.querySelector(".question");
+const optionButtons = document.querySelectorAll(".option");
+const nextBtn = document.querySelector(".btn");
+const scoreElement = document.querySelector("#score")
+const numofque = document.querySelector(".numofque")
+const allque = document.querySelector(".allque")
+
+allque.innerHTML = questions.length
+function loadQuestion() {
+  nextBtn.disabled = true
+  question.innerHTML = questions[current].question;
+  
+  optionButtons.forEach((btn, ind) => {
+    btn.innerHTML = questions[current].option[ind];
+    btn.onclick = () => {
+      chackanswer(ind)
+      nextBtn.disabled = false
+    }
+  });
 }
 
 function chackanswer(ind) {
-    let correctans = questions[current].answer;
-    option.forEach(btn => btn.disabled = true);
-    option.forEach((el, index) => {
-        if(index === correctans) {
-            el.style.background = "Green";
-            el.style.color = "White";
-        } else if(index === ind){
-            el.style.background = "Red";
-            el.style.color = "White";
-        }
-    })
-    
-}
+  let correctAns = questions[current].answer;
+  if (ind === correctAns) {
+    score++;
+    scoreElement.textContent = "🏆 Score : " + score;
+  }
 
-next.onclick = () => {
-    current++;
-    if(current < questions.length) {
-        loadquestion()
+  optionButtons.forEach(btn => btn.disabled = true);
+  optionButtons.forEach((btn, index) => {
+    if (index === correctAns) {
+      btn.style.background = "rgb(0, 128, 0, 0.2)";
+      btn.style.border = "2px solid green";
+    } else if (index === ind) {
+      btn.style.background = "rgb(255, 0, 0, 0.2)";
+      btn.style.border = "2px solid red";
     }
-
+  });
 }
 
+
+nextBtn.addEventListener("click", function () {
+  current++;
+  optionButtons.forEach(btn => {
+    btn.disabled = false;
+    btn.style.background = "";
+    btn.style.border = ""
+  });
+  if (current < questions.length) {
+    numofque.innerHTML = current+1;
+    loadQuestion();
+  } else {
+    question.innerHTML = "Quiz Completed!";
+    let h3 = document.createElement("h3");
+    question.appendChild(h3)
+    h3.innerHTML = `Your Score: ${score} Our of ${questions.length}`
+    optionButtons.forEach(btn => btn.style.display = "none");
+    nextBtn.innerHTML = "Try Again";
+    nextBtn.onclick = () => {
+      location.reload();
+    }
+  }
+});
+
+
+loadQuestion()
 
 
 loadquestion();
